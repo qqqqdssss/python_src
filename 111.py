@@ -1,3 +1,4 @@
+#环境检测脚本
 import torch
 import cv2
 import os
